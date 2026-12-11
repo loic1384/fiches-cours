@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prospection IA, D&#233;mos de Closing et Workflows Multi-Agents</title>
+<style>
+  body { margin:0; padding:32px 20px; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:#f8fafc; color:#0f172a; line-height:1.65; }
+  article { max-width:860px; margin:0 auto; background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:32px 38px; box-shadow:0 2px 10px rgba(15,23,42,0.04); }
+  h1 { margin-top:0; font-size:26px; border-bottom:2px solid #0284c7; padding-bottom:10px; color:#0f172a; }
+  h2 { margin-top:1.5em; font-size:19px; color:#0369a1; }
+  h3 { margin-top:1.2em; font-size:16px; color:#1e293b; }
+  table { width:100%; border-collapse:collapse; margin:16px 0; font-size:14px; }
+  th, td { border:1px solid #cbd5e1; padding:8px 10px; text-align:left; }
+  th { background:#f1f5f9; font-weight:600; }
+  code { background:#f1f5f9; padding:2px 6px; border-radius:4px; font-size:0.92em; }
+  blockquote { border-left:4px solid #0284c7; margin:12px 0; padding:6px 14px; background:#f0f9ff; color:#334155; border-radius:0 6px 6px 0; }
+  hr { border:0; border-top:1px solid #e2e8f0; margin:20px 0; }
+  @media print { body { background:#fff; padding:0; } article { border:0; box-shadow:none; padding:0; max-width:none; } }
+</style>
+</head>
+<body>
+<article><h1>Prospection IA, D&#233;mos de Closing et Workflows Multi-Agents</h1>
+<blockquote><strong>Date</strong> : Lundi 7 d&#233;cembre 2026 (11h50 – 13h17) &#183; <strong>Format</strong> : D&#233;monstrations live, cas pratiques sectoriels et &#233;changes classe</blockquote>
+<h2>L&#39;essentiel en 3 points</h2>
+<ul>
+<li><strong>Passer du &#171; bricolage dans le chat &#187; aux syst&#232;mes connect&#233;s</strong> : reprompter manuellement dans Claude donne des r&#233;sultats variables. Pour toute t&#226;che r&#233;currente, il faut r&#233;diger un <strong>PRD</strong> (cahier des charges pr&#233;cis) et connecter des <strong>workflows multi-agents via API</strong>.</li>
+<li><strong>Vendre par la preuve concr&#232;te (Closing par la d&#233;mo)</strong> : ne jamais arriver en rendez-vous avec un discours th&#233;orique. Enregistrer l&#39;entretien d&#233;couverte, injecter la transcription dans l&#39;IA, scraper le site du prospect et pr&#233;senter un <strong>prototype fonctionnel bas&#233; sur son vrai m&#233;tier</strong> (en 48h).</li>
+<li><strong>S&#39;appuyer sur l&#39;open source et l&#39;automatisation m&#233;dia</strong> : utiliser <strong>Hugging Face</strong> (mod&#232;les pr&#234;ts &#224; l&#39;emploi + GPU lou&#233;s &#224; la demande uniquement pour les d&#233;mos) et industrialiser la cr&#233;ation de contenu (vid&#233;o + SEO + affiliation) comme levier d&#39;acquisition et de revenus compl&#233;mentaires.</li>
+</ul>
+<hr>
+<h2>Explications claires par th&#232;me</h2>
+<h3>1. Prospection IA, signaux march&#233; &amp; CRM</h3>
+<p>Un pipeline de prospection automatis&#233; ne se limite pas &#224; envoyer des emails en masse : il croise <strong>ciblage</strong>, <strong>signaux faibles</strong> et <strong>suivi commercial</strong>.</p>
+<ul>
+<li><strong>Pipeline type</strong> : saisie de l&#39;offre → g&#233;n&#233;ration automatique des cibles (<em>ICP</em>), postes d&#233;cideurs et personas → recherche et enrichissement via API → cr&#233;ation d&#39;un script d&#39;appel avec &#233;coute en temps r&#233;el et agr&#233;gation des objections → campagnes d&#39;emailing et suivi CRM.</li>
+<li><strong>D&#233;tection de signaux march&#233; (<em>pain points</em>)</strong> :</li>
+<li><em>Signal recrutement</em> : rep&#233;rer une offre d&#39;emploi sur le site d&#39;une PME (ex. &#171; assistant d&#39;exploitation &#187; en logistique mentionnant la saisie manuelle de documents) r&#233;v&#232;le un besoin imm&#233;diat d&#39;automatisation.</li>
+<li><em>Signal technique</em> : absence d&#39;enregistrement <strong>DMARC</strong> (probl&#232;me de d&#233;livrabilit&#233; email).</li>
+<li><em>Signal financier</em> : &#233;ligibilit&#233; aux aides publiques (ex. <strong>Data IA Diagnostics</strong>).</li>
+</ul>
+<h3>2. Cas terrain &amp; bonnes pratiques (B2C, Donn&#233;es sensibles, Back-office)</h3>
+<ul>
+<li><strong>Cas clinique esth&#233;tique (B2C &amp; RGPD)</strong> :</li>
+<li><em>Probl&#232;me</em> : d&#233;pendance &#224; <strong>Doctolib</strong>, fiches clients encore remplies sur papier, blocage humain face aux nouveaux outils.</li>
+<li><em>R&#232;gle l&#233;gale B2C</em> : la prospection &#224; froid est interdite, mais la <strong>relance des clients existants</strong> (ex. rappel pour une s&#233;ance saisonni&#232;re ou une r&#233;currence &#224; 6 mois) est autoris&#233;e.</li>
+<li><em>Action prioritaire</em> : stopper la perte de donn&#233;es papier via un outil simple de scan/photo des fiches et <strong>prot&#233;ger les donn&#233;es de sant&#233;</strong> (privil&#233;gier une <strong>IA en local</strong>).</li>
+<li><strong>Architecture Multi-Agents (exemple back-office comptable)</strong> :</li>
+<li>Au lieu d&#39;un agent unique qui fait tout, on s&#233;pare les r&#244;les : un <strong>Agent Ex&#233;cutant</strong> (ex. comptable qui r&#233;cup&#232;re les factures), un <strong>Agent V&#233;rificateur</strong> (contr&#244;le qualit&#233;), un <strong>Agent Certificateur</strong>, un <strong>Agent D&#233;veloppeur</strong> et un <strong>Orchestrateur</strong> qui coordonne l&#39;ensemble via API et bascule automatiquement sur d&#39;autres cr&#233;dits en cas de quota atteint.</li>
+</ul>
+<h3>3. M&#233;thode de Closing &#171; sans comp&#233;tence m&#233;tier pr&#233;alable &#187;</h3>
+<p>Comment vendre une solution IA &#224; un secteur qu&#39;on ne conna&#238;t pas (ex. architectes d&#39;int&#233;rieur de luxe, restauration, pi&#232;ces d&#233;tach&#233;es) ?</p>
+<ul>
+<li><strong>&#201;couter</strong> : faire un entretien d&#233;couverte o&#249; le client d&#233;crit son quotidien et ses logiciels (ex. <em>Cinema 4D</em>).</li>
+<li><strong>Capturer</strong> : r&#233;cup&#233;rer la <strong>transcription</strong> de l&#39;&#233;change et <strong>scraper le site web</strong> du prospect (catalogue produits, mati&#232;res, vocabulaire).</li>
+<li><strong>Prototyper en 48h</strong> : construire une <strong>d&#233;mo concr&#232;te</strong> avec les vrais produits du client.</li>
+<li><strong>Traiter les objections m&#233;tier dans le produit</strong> :</li>
+<li><em>Cas Architectes d&#39;int&#233;rieur (2 jours de dev)</em> : g&#233;n&#233;ration de rendus photor&#233;alistes depuis un croquis papier + photo d&#39;un vrai tissu, respect des <strong>cotes exactes</strong> en vectoriel (SVG), aper&#231;u en <strong>R&#233;alit&#233; Augment&#233;e (RA)</strong> via QR code, export des <strong>m&#233;tr&#233;s et devis en Excel</strong>, et pilotage direct de <strong>Blender</strong> (gratuit, sans licence Cinema 4D).</li>
+<li><em>Cas Cha&#238;ne de restaurants</em> : pr&#233;diction de fr&#233;quentation et de masse salariale (croisement historique ventes + m&#233;t&#233;o + vacances + <strong>Skello</strong>), analyse vid&#233;o sur les <strong>cam&#233;ras existantes</strong> (d&#233;tection des tables libres/&#224; d&#233;barrasser → alertes webhook) et <strong>agent vocal t&#233;l&#233;phonique</strong> pour les r&#233;servations pendant le service.</li>
+<li><em>Cas CRM 3D (&#171; effet waouh &#187;)</em> : visualisation du pipeline client en 3D temps r&#233;el (connect&#233; directement &#224; la base de donn&#233;es et &#224; la t&#233;l&#233;phonie type <strong>Ringover</strong>, sans besoin de RAG).</li>
+</ul>
+<h3>4. Hugging Face : r&#233;utiliser l&#39;open source &amp; louer des GPU</h3>
+<p><strong>Hugging Face</strong> (&#171; le GitHub de l&#39;IA &#187;) permet d&#39;&#233;viter de r&#233;inventer des mod&#232;les sp&#233;cialis&#233;s (d&#233;tection vid&#233;o, image, audio, 3D) :</p>
+<ul>
+<li><strong>Spaces</strong> : interfaces pr&#234;tes &#224; tester dans le navigateur.</li>
+<li><strong>Inference Providers / API</strong> : appeler des mod&#232;les open source (<em>DeepSeek</em>, <em>Qwen</em>, <em>MiniMax</em>…) sans machine locale puissante.</li>
+<li><strong>Location de GPU &#224; la demande</strong> (ou <strong>Google Colab</strong>) : louer un GPU puissant (ex. <strong>H200 &#224; ~5 $/heure</strong>) uniquement pendant une d&#233;mo client pour garantir une r&#233;ponse instantan&#233;e.</li>
+<li><strong>Bon r&#233;flexe co&#251;t</strong> : <strong>toujours couper l&#39;instance GPU apr&#232;s la d&#233;mo</strong> pour ne pas &#234;tre factur&#233; &#224; l&#39;heure inutilement.</li>
+</ul>
+<h3>5. Automatisation Vid&#233;o &amp; Mon&#233;tisation par l&#39;Affiliation</h3>
+<ul>
+<li><strong>Pipeline Vid&#233;o automatis&#233; (&#224; partir d&#39;un PRD)</strong> :</li>
+<li><em>Veille tendances</em> : rep&#233;rer les sujets et cha&#238;nes qui performent dans une niche.</li>
+<li><em>Scripts</em> : r&#233;&#233;criture compl&#232;te assist&#233;e par IA (contr&#244;le de similarit&#233; pour &#233;viter le plagiat).</li>
+<li><em>Tournage / Avatar</em> : prompteur intelligent suivant la voix ou avatar <strong>HeyGen</strong>.</li>
+<li><em>Montage</em> : floutage/censure automatique des donn&#233;es sensibles, traitement audio, pont vers <strong>DaVinci Resolve</strong> (ou rendu sur Mac local pour &#233;conomiser le cloud).</li>
+<li><em>Miniatures &amp; Publication</em> : g&#233;n&#233;ration de 3 miniatures + planification multi-r&#233;seaux (YouTube, Instagram, TikTok, LinkedIn) via API (ex. <strong>SocialBu</strong> / <strong>SocialBee</strong>).</li>
+<li><strong>Affiliation automatis&#233;e (revenus passifs)</strong> :</li>
+<li><em>Principe</em> : cr&#233;er des vid&#233;os ou sites comparatifs cibl&#233;s via les <strong>questions fr&#233;quentes Google</strong> (<em>People Also Ask</em>) et rediriger vers des marchands via liens track&#233;s (cookies de 24h &#224; 1 mois).</li>
+<li><em>Pr&#233;requis</em> : disposer au minimum d&#39;un statut d&#39;entrepreneur / <strong>Kbis</strong> pour rejoindre des programmes comme Amazon Partenaires.</li>
+</ul>
+<hr>
+<h2>Outils &amp; Chiffres cl&#233;s</h2>
+<table>
+<tr><th>Cat&#233;gorie</th><th>Outils / Exemples cit&#233;s</th><th>Chiffres &amp; Rep&#232;res du cours</th></tr>
+<tr><td><strong>IA &amp; Mod&#232;les</strong></td><td>Claude, ChatGPT / Codex, Gemini, DeepSeek, Qwen, MiniMax</td><td>Cumul d&#39;abonnements pour &#233;viter les pannes de quota (ex. abo Claude &#224; <strong>100 €/mois</strong> insuffisant seul pour toute une entreprise multi-sites)</td></tr>
+<tr><td><strong>Open Source &amp; GPU</strong></td><td>Hugging Face (Spaces, Endpoints), Google Colab, Voice Studio (voix locale gratuite)</td><td>GPU <strong>H200 &#224; ~5 $/h</strong> (&#224; couper apr&#232;s la d&#233;mo)</td></tr>
+<tr><td><strong>Infrastructure</strong></td><td>VPS, Blender, DaVinci Resolve, Skello, Ringover</td><td>Serveur VPS : <strong>~30 €/mois</strong> pour <strong>64 Go de RAM</strong></td></tr>
+<tr><td><strong>Vid&#233;o &amp; Publication</strong></td><td>HeyGen (avatar), SocialBu / SocialBee (API multi-r&#233;seaux)</td><td>D&#233;mo architectes r&#233;alis&#233;e en <strong>2 jours</strong> ; rythme auto possible de <strong>4 &#224; 5 vid&#233;os/jour</strong></td></tr>
+<tr><td><strong>Back-office &amp; Affiliation</strong></td><td>Amazon Partenaires, Shopify, Revolut</td><td><strong>513 factures</strong> rapproch&#233;es en auto ; <strong>6,5 %</strong> (~50 €) sur tapis Amazon, <strong>120 €</strong> / inscription Shopify, <strong>40 €</strong> parrainage Revolut ; vid&#233;os durables &#224; <strong>25 000 – 52 000 vues</strong></td></tr>
+</table>
+<hr>
+<h2>&#192; appliquer concr&#232;tement</h2>
+<ul>
+<li>&#9744; <strong>R&#233;diger un PRD</strong> avant de coder ou d&#39;automatiser un workflow r&#233;current (au lieu d&#39;improviser dans le chat).</li>
+<li>&#9744; <strong>Tester la m&#233;thode &#171; D&#233;couverte → Transcription → Prototype &#187;</strong> : utiliser la transcription d&#39;un &#233;change + le site web d&#39;un prospect pour pr&#233;parer une d&#233;mo sur mesure avant un rendez-vous.</li>
+<li>&#9744; <strong>S&#233;parer ex&#233;cution et contr&#244;le</strong> dans les automatisations critiques (pattern <em>Agent Ex&#233;cutant + Agent V&#233;rificateur</em>).</li>
+<li>&#9744; <strong>Explorer un Space ou mod&#232;le Hugging Face</strong> utile &#224; son projet (voix locale, vision, g&#233;n&#233;ration) et penser &#224; couper toute instance GPU payante apr&#232;s usage.</li>
+<li>&#9744; <strong>Rep&#233;rer 5 questions Google (<em>People Also Ask</em>)</strong> sur sa th&#233;matique pour tester une premi&#232;re vid&#233;o ou page comparative &#224; fort potentiel SEO.</li>
+</ul></article>
+</body>
+</html>
